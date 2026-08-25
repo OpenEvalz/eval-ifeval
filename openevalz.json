@@ -1,0 +1,50 @@
+{
+  "openevalz_version": 1,
+  "eval": {
+    "id": "ifeval",
+    "slug": "ifeval",
+    "title": "IFEval: Instruction-Following Evaluation",
+    "group": "Reasoning",
+    "tags": [],
+    "source": "core"
+  },
+  "upstream": {
+    "repo": "https://github.com/UKGovernmentBEIS/inspect_evals",
+    "path": "src/inspect_evals/ifeval",
+    "inspect_ai": "0.3.260",
+    "eval_version": "2-A",
+    "dependency": "ifeval"
+  },
+  "execution": {
+    "class": "plain",
+    "cost_class": "low",
+    "sandbox": null,
+    "requires_internet": false,
+    "fast": true,
+    "supports_k8s": false,
+    "environment": ""
+  },
+  "tasks": [
+    {
+      "name": "ifeval",
+      "samples": 541
+    }
+  ],
+  "total_samples": 541,
+  "external_assets": [
+    {
+      "type": "git_dependency",
+      "source": "https://github.com/josejg/instruction_following_eval",
+      "state": "pinned"
+    },
+    {
+      "type": "huggingface",
+      "source": "google/IFEval",
+      "state": "pinned"
+    }
+  ],
+  "scaffolds": [
+    "baseline"
+  ],
+  "generated": "2026-08-25"
+}
